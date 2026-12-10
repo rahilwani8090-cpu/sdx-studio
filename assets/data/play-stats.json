@@ -1,6 +1,6 @@
 {
   "source": "Google Play listings (gl=IN)",
-  "changed_on": "2026-12-05",
+  "changed_on": "2026-12-10",
   "apps": {
     "tafseer": {
       "installs": "1K+",
@@ -30,8 +30,8 @@
     },
     "kashmirmarket": {
       "installs": "50+",
-      "version": "1.0.6",
-      "updated": "Nov 20, 2026"
+      "version": "1.0.7",
+      "updated": "Dec 10, 2026"
     }
   }
 }
