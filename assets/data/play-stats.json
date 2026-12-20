@@ -1,13 +1,13 @@
 {
   "source": "Google Play listings (gl=IN)",
-  "changed_on": "2026-12-18",
+  "changed_on": "2026-12-20",
   "apps": {
     "tafseer": {
       "installs": "1K+",
       "rating": "4.6",
       "reviews": "31",
-      "version": "2.7.1",
-      "updated": "Dec 5, 2026"
+      "version": "2.8.1",
+      "updated": "Dec 20, 2026"
     },
     "habitflow": {
       "installs": "100+",
